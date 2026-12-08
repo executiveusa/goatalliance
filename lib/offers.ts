@@ -96,6 +96,32 @@ export const OFFERS: Offer[] = [
     pilot: false,
     requiresProof: ['lead validation pipeline live', 'refund terms in writing'],
   },
+  {
+    // Roofing lead-gen offer from "Close More Roofing Sales TODAY (10 Easy
+    // Ways)" (https://youtu.be/mmHBQhSBq5o), sent by Bambu 2026-12-07:
+    // "add it to goat repo as a way to make leads". Full offer doc lives in
+    // the private goat-offers repo at offers/roofing-lead-reactivation.md.
+    // Price stays 0 until Bambu supplies one (no invented prices).
+    id: 'roofing-lead-reactivation',
+    kind: 'growth_subscription',
+    name: 'Roofing Lead Reactivation',
+    placeholderCopy: true,
+    interval: 'month',
+    amountUsdCents: 0,
+    stripePriceEnvVar: 'STRIPE_PRICE_ROOFING_REACTIVATION',
+    features: [
+      'old-lead reactivation campaign run on the contractor CRM',
+      'no-close follow-up call after every unsold appointment',
+      'firm next-appointment booking with calendar invite and reminders',
+      'lead routing by closer performance via lead scoring',
+    ],
+    sponsored: false,
+    pilot: false,
+    requiresProof: [
+      'client consent to contact their old leads',
+      'state call-recording compliance checked',
+    ],
+  },
 ]
 
 export function offerWithStatus(offer: Offer) {
